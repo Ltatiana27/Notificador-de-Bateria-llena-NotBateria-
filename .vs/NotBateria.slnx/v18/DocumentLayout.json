@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\w11\\source\\repos\\NotBateria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2570096-DD56-4CEA-B02A-A471BFE0B327}|NotBateria\\NotBateria.csproj|c:\\users\\w11\\source\\repos\\notbateria\\notbateria\\batterywarningform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2570096-DD56-4CEA-B02A-A471BFE0B327}|NotBateria\\NotBateria.csproj|solutionrelative:notbateria\\batterywarningform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2570096-DD56-4CEA-B02A-A471BFE0B327}|NotBateria\\NotBateria.csproj|C:\\Users\\w11\\source\\repos\\NotBateria\\notbateria\\fullscreennotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2570096-DD56-4CEA-B02A-A471BFE0B327}|NotBateria\\NotBateria.csproj|solutionrelative:notbateria\\fullscreennotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2570096-DD56-4CEA-B02A-A471BFE0B327}|NotBateria\\NotBateria.csproj|C:\\Users\\w11\\source\\repos\\NotBateria\\notbateria\\configform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2570096-DD56-4CEA-B02A-A471BFE0B327}|NotBateria\\NotBateria.csproj|solutionrelative:notbateria\\configform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2570096-DD56-4CEA-B02A-A471BFE0B327}|NotBateria\\NotBateria.csproj|C:\\Users\\w11\\source\\repos\\NotBateria\\notbateria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2570096-DD56-4CEA-B02A-A471BFE0B327}|NotBateria\\NotBateria.csproj|solutionrelative:notbateria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FullScreenNotifier.cs",
+              "DocumentMoniker": "C:\\Users\\w11\\source\\repos\\NotBateria\\NotBateria\\FullScreenNotifier.cs",
+              "RelativeDocumentMoniker": "NotBateria\\FullScreenNotifier.cs",
+              "ToolTip": "C:\\Users\\w11\\source\\repos\\NotBateria\\NotBateria\\FullScreenNotifier.cs",
+              "RelativeToolTip": "NotBateria\\FullScreenNotifier.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAuwNoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T20:05:49.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BatteryWarningForm.cs",
+              "DocumentMoniker": "C:\\Users\\w11\\source\\repos\\NotBateria\\NotBateria\\BatteryWarningForm.cs",
+              "RelativeDocumentMoniker": "NotBateria\\BatteryWarningForm.cs",
+              "ToolTip": "C:\\Users\\w11\\source\\repos\\NotBateria\\NotBateria\\BatteryWarningForm.cs",
+              "RelativeToolTip": "NotBateria\\BatteryWarningForm.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAmwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:07:34.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConfigForm.cs",
+              "DocumentMoniker": "C:\\Users\\w11\\source\\repos\\NotBateria\\NotBateria\\ConfigForm.cs",
+              "RelativeDocumentMoniker": "NotBateria\\ConfigForm.cs",
+              "ToolTip": "C:\\Users\\w11\\source\\repos\\NotBateria\\NotBateria\\ConfigForm.cs",
+              "RelativeToolTip": "NotBateria\\ConfigForm.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T21:40:10.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\w11\\source\\repos\\NotBateria\\NotBateria\\Form1.cs",
+              "RelativeDocumentMoniker": "NotBateria\\Form1.cs",
+              "ToolTip": "C:\\Users\\w11\\source\\repos\\NotBateria\\NotBateria\\Form1.cs",
+              "RelativeToolTip": "NotBateria\\Form1.cs",
+              "ViewState": "AgIAAP8BAAAAAAAAAADwvwsCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:48:37.781Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

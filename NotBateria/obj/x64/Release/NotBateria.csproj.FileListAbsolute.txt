@@ -1,0 +1,13 @@
+C:\Users\PC\source\repos\NotBateria\NotBateria\bin\x64\Release\NotBateria.exe.config
+C:\Users\PC\source\repos\NotBateria\NotBateria\bin\x64\Release\NotBateria.exe
+C:\Users\PC\source\repos\NotBateria\NotBateria\bin\x64\Release\NotBateria.pdb
+C:\Users\PC\source\repos\NotBateria\NotBateria\obj\x64\Release\NotBateria.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\NotBateria\NotBateria\obj\x64\Release\NotBateria.BatteryWarningForm.resources
+C:\Users\PC\source\repos\NotBateria\NotBateria\obj\x64\Release\NotBateria.ConfigForm.resources
+C:\Users\PC\source\repos\NotBateria\NotBateria\obj\x64\Release\NotBateria.Form1.resources
+C:\Users\PC\source\repos\NotBateria\NotBateria\obj\x64\Release\NotBateria.FullScreenNotifier.resources
+C:\Users\PC\source\repos\NotBateria\NotBateria\obj\x64\Release\NotBateria.Properties.Resources.resources
+C:\Users\PC\source\repos\NotBateria\NotBateria\obj\x64\Release\NotBateria.csproj.GenerateResource.cache
+C:\Users\PC\source\repos\NotBateria\NotBateria\obj\x64\Release\NotBateria.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\NotBateria\NotBateria\obj\x64\Release\NotBateria.exe
+C:\Users\PC\source\repos\NotBateria\NotBateria\obj\x64\Release\NotBateria.pdb
